@@ -1,0 +1,72 @@
+body {
+    font-family: sans-serif;
+    margin-left: 25px;
+    margin-right: 25px;
+    margin-bottom: 15px;
+    margin-top: 15px;
+}
+
+header img {
+    width: 150px;
+    height: 150px;
+}
+
+header {
+    background-color: #4b0082;
+    padding: 10px;
+}
+
+header a {
+    text-decoration: none;
+    border-radius: 10px;
+    background-color: cyan;
+    padding: 5px;
+    margin: 10px;
+    color: black;
+    font-size: 20px;
+}
+
+footer p {
+    text-align: center;
+}
+
+.p {
+    font-size:20px;
+}
+
+.pp {
+    font-size:15px;
+}
+
+.form {
+    background-color:Brown;
+}
+
+select {
+    padding: 10px;
+    background-color: white;
+    color: royalblue;
+    border-radius: 10px;
+    font-size: 20px;
+    border: 3px solid navy;
+}
+
+select option {
+    color: white;
+    background-color: navy;
+}
+
+.pipi {
+    font-size: 20px;
+}
+
+main h1 {
+    color: rgb(43, 219, 117);
+    text-align: center;
+    font-size: 50px;
+}
+
+main p {
+    font-size: 25px;
+    margin-bottom: 100px;
+}
